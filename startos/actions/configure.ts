@@ -31,7 +31,7 @@ const inputSpec = InputSpec.of({
   backend: Value.select({
     name: 'Lightning node',
     description:
-      'The Lightning node on this server that makes the invoices. Core Lightning needs CLNrest turned on (its default), and lnaddr gets a key that can only make and look up invoices. LND has no such key for other services: the one lnaddr gets can also pay.',
+      'The Lightning node on this server that makes the invoices. Core Lightning needs CLNrest turned on (its default), and lnaddr gets a key that can only make and look up invoices. LND has no such key for other services: the one lnaddr gets can also pay. Switch nodes only when no invoices are waiting to be paid: afterwards lnaddr asks the new node, so a late payment to an old invoice still arrives but does not show as paid.',
     default: 'lnd',
     values: { lnd: 'LND', cln: 'Core Lightning' },
   }),

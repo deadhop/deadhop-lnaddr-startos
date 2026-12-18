@@ -58,10 +58,10 @@ node.
 1. Download `deadhop-lnaddr_x86_64.s9pk` (or `_aarch64`) from the
    [releases page](https://github.com/deadhop/deadhop-lnaddr-startos/releases).
 2. In StartOS, choose **Sideload** (top bar) and pick the file.
-3. Start the service and open the **Status page** interface. It shows this node's public key.
+3. Before the first start, open **Actions & Config → Configure**, choose your Lightning node (LND or Core Lightning),
+   enter the gateway's public key and your addresses, and save. Configure works while the service is stopped.
+4. Start the service and open the **Status page** interface. It shows this node's public key.
    Give it to your gateway (`LNADDR_GATEWAY_NODE`).
-4. In **Actions & Config → Configure**, choose your Lightning node (LND or Core Lightning), enter the gateway's public key and your addresses, and save.
-   The node restarts and starts serving.
 
 ## Updates
 

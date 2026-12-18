@@ -19,10 +19,10 @@ Lightning needs CLNrest turned on, which is its default.
 
 ## Set it up
 
-1. Start the service and open the **Status page** interface. It shows this node's public key.
-2. On the gateway, add that key (`LNADDR_GATEWAY_NODE`).
-3. **Actions & Config → Configure**: choose your Lightning node, enter the gateway's public key and the addresses this node
-   serves (the names before the @), and save. The node restarts and starts serving.
+1. Before the first start, **Actions & Config → Configure**: choose your Lightning node, enter the gateway's public key
+   and the addresses this node serves (the names before the @), and save.
+2. Start the service and open the **Status page** interface. It shows this node's public key.
+3. On the gateway, add that key (`LNADDR_GATEWAY_NODE`). The node starts serving once the gateway knows it.
 4. Check the Status page, then ask your gateway for a small invoice and pay it.
 
 ## The credential
