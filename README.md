@@ -80,7 +80,7 @@ lnaddr's behaviour (invoices, the gateway, relays) go to
 
 | Path | What |
 | --- | --- |
-| `startos/` | The package: manifest, daemons, actions, interfaces, backups, versions (SDK 4.1.0) |
+| `startos/` | The package: manifest, daemons, actions, interfaces, backups, versions (SDK 5.0.1) |
 | `release.json` | What the package ships: the lnaddr version, the packaging revision, the image pinned by digest. Only `just bump` writes it. |
 | `profile.json` | The settings Configure offers. The Umbrel app ([deadhop/umbrel](https://github.com/deadhop/umbrel)) has the same file. |
 | `scripts/` | `startos.mjs` (bump, check, parity) and `release-lib.mjs`, shared byte for byte with deadhop/umbrel and the other StartOS packages |
