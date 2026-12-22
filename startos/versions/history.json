@@ -2,5 +2,9 @@
   {
     "version": "0.2.0:0",
     "notes": "deadhop lnaddr 0.2.0 (https://github.com/deadhop/lnaddr/releases/tag/v0.2.0)."
+  },
+  {
+    "version": "0.2.1:0",
+    "notes": "deadhop lnaddr 0.2.1 (https://github.com/deadhop/lnaddr/releases/tag/v0.2.1)."
   }
 ]
